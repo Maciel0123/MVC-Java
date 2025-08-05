@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: 'postgres:latest'
+    container_name: poderes
+    environment:
+      - 'POSTGRES_DB=poderes'
+      - 'POSTGRES_PASSWORD=poderes'
+      - 'POSTGRES_USER=poderes'
+    ports:
+      - '5432:5432'
