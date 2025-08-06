@@ -13,7 +13,7 @@ public class PoderesService {
         this.poderesRepository = poderesRepository;
     }
 
-    public List<PoderesModel> getAllPoderes(){
+    public List<Poderes> getAllPoderes(){
         return poderesRepository.findAll();
     }
 
